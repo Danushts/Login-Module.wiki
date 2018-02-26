@@ -1,1 +1,1 @@
-![Login Templete](https://ibb.co/n7nXxc)
+![Login templet]([url=https://ibb.co/n7nXxc][img]https://preview.ibb.co/m54qiH/1.png[/img][/url])
